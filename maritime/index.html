@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HREM · Maritime & Remote Telemetry</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-theme="maritime"><div class="aurora"></div>
+<header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Maritime</span></div>
+<nav><a class="link" href="../">Home</a><a class="link" href="../sdk/">SDK</a></nav></div></header>
+<div class="wrap hero">
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h1 style="margin-top:18px">Keep the fleet connected<br>on a <span class="grad">thread of bandwidth.</span></h1>
+  <p class="sub">Satellite and remote links are thin, costly, and drop constantly. HREM sends only what changed — so vessels, rigs, and remote sensors stay in exact sync for a fraction of the data.</p>
+  <div class="cta"><a class="btn btn-primary" href="#wait">Join the waitlist</a><a class="btn btn-ghost" href="#est">Model your savings</a></div>
+</div>
+<section><div class="wrap">
+  <h2 data-reveal>The cost of staying connected at sea</h2>
+  <p class="lead" data-reveal>Every redundant byte crosses an expensive link. HREM removes the redundancy.</p>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">🛰️</div><h3>Expensive links</h3><p>Satellite data is priced per MB. Re-sending unchanged telemetry burns budget for nothing.</p></div>
+    <div class="card" data-reveal><div class="ico">📡</div><h3>Dropped connections</h3><p>Intermittent links break naive sync. Exact-state delta sync resumes cleanly with tiny payloads.</p></div>
+    <div class="card" data-reveal><div class="ico">🔋</div><h3>Power &amp; battery</h3><p>Less radio time means less power draw on buoys, trackers, and remote IoT.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Model your fleet's savings</h2>
+  <p class="lead" data-reveal>Drag the controls — a live estimate from the delta-sync model. Adjust to your operation.</p>
+  <div class="est" id="est" data-reveal>
+    <div>
+      <label class="ctl"><span>Vessels / devices <b data-val="units"></b></span><input type="range" data-key="units" data-fmt="num" min="1" max="5000" step="1" value="250"></label>
+      <label class="ctl"><span>Reports per device / day <b data-val="rate"></b></span><input type="range" data-key="rate" data-fmt="num" min="1" max="2880" step="1" value="288"></label>
+      <label class="ctl"><span>Payload per report <b data-val="payload"></b></span><input type="range" data-key="payload" data-fmt="bytes" min="64" max="65536" step="64" value="2048"></label>
+      <label class="ctl"><span>Bytes changed per report <b data-val="change"></b></span><input type="range" data-key="change" data-fmt="pct" min="0.01" max="20" step="0.01" value="0.5"></label>
+      <label class="ctl"><span>Link cost <b data-val="cost"></b></span><input type="range" data-key="cost" data-fmt="cost" min="1" max="200" step="1" value="40"></label>
+      <button class="btn btn-ghost" id="estReset">Reset</button>
+    </div>
+    <div class="est-out">
+      <div class="est-row"><span>Without HREM / month</span><b data-out="full"></b></div><div class="bar full"><i data-bar="full"></i></div>
+      <div class="est-row"><span>With HREM / month</span><b data-out="delta"></b></div><div class="bar"><i data-bar="delta"></i></div>
+      <div class="est-big" data-out="pct"></div><small>bandwidth saved</small>
+      <div class="est-cost">≈ <b data-out="cost"></b> / month saved</div>
+      <div class="est-note">Estimate from the delta-sync model (24 B overhead/report). Actual savings depend on change rate.</div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2 data-reveal>Built for the thin edge</h2>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">🚢</div><h3>Vessel telemetry</h3><p>Engine, position, and cargo state synced exactly, without re-sending the whole record.</p></div>
+    <div class="card" data-reveal><div class="ico">🛢️</div><h3>Offshore &amp; rigs</h3><p>Sensor fleets on costly backhaul stay current on kilobytes, not megabytes.</p></div>
+    <div class="card" data-reveal><div class="ico">🌊</div><h3>Buoys &amp; remote IoT</h3><p>Battery-powered nodes transmit less and live longer.</p></div>
+    <div class="card" data-reveal><div class="ico">🛡️</div><h3>Quantum-resistant</h3><p>Integrity and authenticity guarded by post-quantum primitives, even offline.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Roadmap</h2>
+  <div class="road">
+    <div class="step" data-reveal><div class="n">1</div><div><h4>Engine — live today</h4><p>The delta-sync + exact-state core ships now in the HREM SDK.</p></div></div>
+    <div class="step" data-reveal><div class="n">2</div><div><h4>Telemetry pack</h4><p>Store-and-forward, link-aware batching, and device profiles for maritime/IoT.</p></div></div>
+    <div class="step" data-reveal><div class="n">3</div><div><h4>Fleet console</h4><p>Dashboard for devices, savings, and sync health across the fleet.</p></div></div>
+  </div>
+</div></section>
+<section id="wait"><div class="wrap"><div class="wait" data-reveal>
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h2 style="margin:14px 0 8px">Get notified at launch</h2>
+  <p class="lead" style="margin-bottom:20px">The engine is live in the SDK today. The maritime pack is on the way — be first to know.</p>
+  <a class="btn btn-primary" href="mailto:primalflame144@gmail.com?subject=Waitlist%3A%20Maritime%20%26%20Remote%20Telemetry">Join the waitlist</a>
+  <div><button class="btn btn-ghost" style="margin-top:12px" data-copy="primalflame144@gmail.com">Copy email</button></div>
+  <p class="note">Or try the <a href="../sdk/">live SDK</a> now.</p>
+</div></div></section>
+<footer><div class="wrap">HREM · Maritime &amp; Remote Telemetry · © 2026</div></footer>
+<script src="../assets/product.js"></script></body></html>

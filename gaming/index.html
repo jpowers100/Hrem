@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HREM · Gaming & Streaming</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-theme="gaming"><div class="aurora"></div>
+<header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Gaming</span></div>
+<nav><a class="link" href="../">Home</a><a class="link" href="../sdk/">SDK</a></nav></div></header>
+<div class="wrap hero">
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h1 style="margin-top:18px">Ship patches &amp; state,<br>not <span class="grad">the whole world.</span></h1>
+  <p class="sub">Players re-download gigabytes that barely changed. HREM moves only the delta — lighter patches, faster cloud saves, leaner server state.</p>
+  <div class="cta"><a class="btn btn-primary" href="#wait">Join the waitlist</a><a class="btn btn-ghost" href="#est">Model your savings</a></div>
+</div>
+<section><div class="wrap">
+  <h2 data-reveal>Bandwidth is the hidden cost of play</h2>
+  <p class="lead" data-reveal>Patches, saves, and state sync re-send data that mostly already exists.</p>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">📦</div><h3>Huge patches</h3><p>Multi-GB updates where only a sliver changed. Delta patches send the sliver.</p></div>
+    <div class="card" data-reveal><div class="ico">☁️</div><h3>Cloud saves</h3><p>Sync a save by its changed bytes, not the whole file, every autosave.</p></div>
+    <div class="card" data-reveal><div class="ico">🖥️</div><h3>Server state</h3><p>Exact-state sync keeps servers aligned with tiny, verifiable deltas.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Model your bandwidth savings</h2>
+  <p class="lead" data-reveal>Live estimate from the delta-sync model. Tune it to your title.</p>
+  <div class="est" id="est" data-reveal>
+    <div>
+      <label class="ctl"><span>Players / clients <b data-val="units"></b></span><input type="range" data-key="units" data-fmt="num" min="1" max="2000000" step="1000" value="100000"></label>
+      <label class="ctl"><span>Syncs per player / day <b data-val="rate"></b></span><input type="range" data-key="rate" data-fmt="num" min="1" max="2000" step="1" value="60"></label>
+      <label class="ctl"><span>Payload per sync <b data-val="payload"></b></span><input type="range" data-key="payload" data-fmt="bytes" min="256" max="1048576" step="256" value="65536"></label>
+      <label class="ctl"><span>Bytes changed per sync <b data-val="change"></b></span><input type="range" data-key="change" data-fmt="pct" min="0.01" max="20" step="0.01" value="1"></label>
+      <label class="ctl"><span>Egress cost <b data-val="cost"></b></span><input type="range" data-key="cost" data-fmt="cost" min="1" max="200" step="1" value="10"></label>
+      <button class="btn btn-ghost" id="estReset">Reset</button>
+    </div>
+    <div class="est-out">
+      <div class="est-row"><span>Without HREM / month</span><b data-out="full"></b></div><div class="bar full"><i data-bar="full"></i></div>
+      <div class="est-row"><span>With HREM / month</span><b data-out="delta"></b></div><div class="bar"><i data-bar="delta"></i></div>
+      <div class="est-big" data-out="pct"></div><small>bandwidth saved</small>
+      <div class="est-cost">≈ <b data-out="cost"></b> / month saved</div>
+      <div class="est-note">Estimate from the delta-sync model (24 B overhead/sync). Actual savings depend on change rate.</div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2 data-reveal>Where it plugs in</h2>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">🎮</div><h3>Game patches</h3><p>Delta updates that send only changed blocks.</p></div>
+    <div class="card" data-reveal><div class="ico">💾</div><h3>Cloud saves</h3><p>Autosave sync on kilobytes, not megabytes.</p></div>
+    <div class="card" data-reveal><div class="ico">🌐</div><h3>Server state</h3><p>Exact, verifiable state replication between nodes.</p></div>
+    <div class="card" data-reveal><div class="ico">📺</div><h3>Streaming</h3><p>Lighter state channels for interactive streams.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Roadmap</h2>
+  <div class="road">
+    <div class="step" data-reveal><div class="n">1</div><div><h4>Engine — live today</h4><p>Delta-sync + exact-state core ships now in the HREM SDK.</p></div></div>
+    <div class="step" data-reveal><div class="n">2</div><div><h4>Patch &amp; save pack</h4><p>Block-delta patching and save-sync helpers for game clients.</p></div></div>
+    <div class="step" data-reveal><div class="n">3</div><div><h4>State replication</h4><p>Server-to-server exact-state sync with verifiable integrity.</p></div></div>
+  </div>
+</div></section>
+<section id="wait"><div class="wrap"><div class="wait" data-reveal>
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h2 style="margin:14px 0 8px">Get notified at launch</h2>
+  <p class="lead" style="margin-bottom:20px">The engine is live in the SDK today. The gaming pack is on the way.</p>
+  <a class="btn btn-primary" href="mailto:primalflame144@gmail.com?subject=Waitlist%3A%20Gaming%20%26%20Streaming">Join the waitlist</a>
+  <div><button class="btn btn-ghost" style="margin-top:12px" data-copy="primalflame144@gmail.com">Copy email</button></div>
+  <p class="note">Or try the <a href="../sdk/">live SDK</a> now.</p>
+</div></div></section>
+<footer><div class="wrap">HREM · Gaming &amp; Streaming · © 2026</div></footer>
+<script src="../assets/product.js"></script></body></html>

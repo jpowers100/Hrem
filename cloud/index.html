@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HREM · Cloud & Fleet Sync</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-theme="cloud"><div class="aurora"></div>
+<header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Cloud</span></div>
+<nav><a class="link" href="../">Home</a><a class="link" href="../sdk/">SDK</a></nav></div></header>
+<div class="wrap hero">
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h1 style="margin-top:18px">Stop paying to re-send<br><span class="grad">the same bytes.</span></h1>
+  <p class="sub">Cloud sync and fleet telemetry re-upload whole files that barely changed. HREM syncs the delta — exact, lossless, and a fraction of the egress.</p>
+  <div class="cta"><a class="btn btn-primary" href="#wait">Join the waitlist</a><a class="btn btn-ghost" href="#est">Model your savings</a></div>
+</div>
+<section><div class="wrap">
+  <h2 data-reveal>Egress is the bill nobody reads</h2>
+  <p class="lead" data-reveal>Every full re-upload is egress you pay for twice — once to send, once to store.</p>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">💸</div><h3>Egress fees</h3><p>Cloud providers charge per GB out. Delta sync cuts the GBs.</p></div>
+    <div class="card" data-reveal><div class="ico">🔁</div><h3>Redundant sync</h3><p>Backups re-send unchanged data on every cycle. HREM sends only the change.</p></div>
+    <div class="card" data-reveal><div class="ico">🚚</div><h3>Fleet telemetry</h3><p>Thousands of machines reporting mostly-identical state, cheaply.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Model your egress savings</h2>
+  <p class="lead" data-reveal>Live estimate from the delta-sync model. Tune it to your fleet.</p>
+  <div class="est" id="est" data-reveal>
+    <div>
+      <label class="ctl"><span>Devices / machines <b data-val="units"></b></span><input type="range" data-key="units" data-fmt="num" min="1" max="100000" step="100" value="5000"></label>
+      <label class="ctl"><span>Syncs per device / day <b data-val="rate"></b></span><input type="range" data-key="rate" data-fmt="num" min="1" max="1440" step="1" value="96"></label>
+      <label class="ctl"><span>Payload per sync <b data-val="payload"></b></span><input type="range" data-key="payload" data-fmt="bytes" min="256" max="10485760" step="256" value="1048576"></label>
+      <label class="ctl"><span>Bytes changed per sync <b data-val="change"></b></span><input type="range" data-key="change" data-fmt="pct" min="0.01" max="20" step="0.01" value="0.2"></label>
+      <label class="ctl"><span>Egress cost <b data-val="cost"></b></span><input type="range" data-key="cost" data-fmt="cost" min="1" max="200" step="1" value="9"></label>
+      <button class="btn btn-ghost" id="estReset">Reset</button>
+    </div>
+    <div class="est-out">
+      <div class="est-row"><span>Without HREM / month</span><b data-out="full"></b></div><div class="bar full"><i data-bar="full"></i></div>
+      <div class="est-row"><span>With HREM / month</span><b data-out="delta"></b></div><div class="bar"><i data-bar="delta"></i></div>
+      <div class="est-big" data-out="pct"></div><small>bandwidth saved</small>
+      <div class="est-cost">≈ <b data-out="cost"></b> / month saved</div>
+      <div class="est-note">Estimate from the delta-sync model (24 B overhead/sync). Actual savings depend on change rate.</div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2 data-reveal>Where it plugs in</h2>
+  <div class="grid">
+    <div class="card" data-reveal><div class="ico">☁️</div><h3>Cloud backup</h3><p>Delta uploads that send only changed blocks.</p></div>
+    <div class="card" data-reveal><div class="ico">🚚</div><h3>Fleet sync</h3><p>Machines and vehicles synced on tiny deltas.</p></div>
+    <div class="card" data-reveal><div class="ico">🏭</div><h3>Edge / IoT</h3><p>Edge nodes report change, not the whole state.</p></div>
+    <div class="card" data-reveal><div class="ico">🛡️</div><h3>Verifiable</h3><p>Exact-state integrity guarded by post-quantum primitives.</p></div>
+  </div>
+</div></section>
+<section style="background:var(--panel)"><div class="wrap">
+  <h2 data-reveal>Roadmap</h2>
+  <div class="road">
+    <div class="step" data-reveal><div class="n">1</div><div><h4>Engine — live today</h4><p>Delta-sync + exact-state core ships now in the HREM SDK.</p></div></div>
+    <div class="step" data-reveal><div class="n">2</div><div><h4>Sync pack</h4><p>Folder &amp; block delta sync with resumable, verifiable transfers.</p></div></div>
+    <div class="step" data-reveal><div class="n">3</div><div><h4>Fleet console</h4><p>Devices, savings, and sync health across the fleet.</p></div></div>
+  </div>
+</div></section>
+<section id="wait"><div class="wrap"><div class="wait" data-reveal>
+  <span class="pill dev">IN DEVELOPMENT</span>
+  <h2 style="margin:14px 0 8px">Get notified at launch</h2>
+  <p class="lead" style="margin-bottom:20px">The engine is live in the SDK today. The cloud/fleet pack is on the way.</p>
+  <a class="btn btn-primary" href="mailto:primalflame144@gmail.com?subject=Waitlist%3A%20Cloud%20%26%20Fleet%20Sync">Join the waitlist</a>
+  <div><button class="btn btn-ghost" style="margin-top:12px" data-copy="primalflame144@gmail.com">Copy email</button></div>
+  <p class="note">Or try the <a href="../sdk/">live SDK</a> now.</p>
+</div></div></section>
+<footer><div class="wrap">HREM · Cloud &amp; Fleet Sync · © 2026</div></footer>
+<script src="../assets/product.js"></script></body></html>
