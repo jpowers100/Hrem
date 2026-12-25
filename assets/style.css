@@ -105,3 +105,6 @@ body[data-theme="predict"]{--accent:#fb923c;--accent2:#fbbf24;--glow:rgba(251,14
 .gate{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.35);border-radius:12px;padding:20px;margin-top:26px}
 .gate h4{color:var(--warn);margin-bottom:8px;font-size:1rem}
 .gate p{color:var(--muted);font-size:.9rem;margin:4px 0}
+body[data-theme="settle"]{--accent:#2dd4bf;--accent2:#22d3ee;--glow:rgba(45,212,191,.18)}
+body[data-theme="federated"]{--accent:#818cf8;--accent2:#c084fc;--glow:rgba(129,140,248,.18)}
+body[data-theme="reputation"]{--accent:#fb7185;--accent2:#f472b6;--glow:rgba(251,113,133,.18)}
