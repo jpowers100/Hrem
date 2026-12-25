@@ -10,8 +10,13 @@
 <section id="use"><div class="wrap"><h2 data-reveal>Use it in 3 commands</h2>
 <pre data-reveal>hrem_sdk.exe notary keygen          (once — keep the key secret)
 hrem_sdk.exe notary sign   "contract.pdf"
-hrem_sdk.exe notary verify "contract.pdf"</pre>
-<p class="lead" data-reveal>Tested: sealed a file, verified VALID, edited one word → TAMPERED. Key-held verification (v1); public-key Lamport signing is on the roadmap.</p></div></section>
+hrem_sdk.exe notary verify "contract.pdf"
+
+# Lamport quantum-safe signatures (one-time key):
+hrem_sdk.exe qsign keygen "q.key"
+hrem_sdk.exe qsign sign   "contract.pdf" "q.key" "contract.sig"
+hrem_sdk.exe qsign verify "contract.pdf" "contract.sig"</pre>
+<p class="lead" data-reveal>Tested: sealed a file, verified VALID, edited one word → TAMPERED. Key-held MAC verification, PLUS Lamport quantum-safe signing now shipped via <code class="inline">qsign</code>.</p></div></section>
 <section style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Why Notary</h2><div class="grid">
 <div class="card" data-reveal><div class="ico">🧾</div><h3>Unforgeable integrity</h3><p>Wegman-Carter MAC — information-theoretic, quantum-safe.</p></div>
 <div class="card" data-reveal><div class="ico">🔍</div><h3>Tamper detection</h3><p>Any alteration breaks the seal. Verified in testing.</p></div>

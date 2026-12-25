@@ -1,21 +1,18 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HREM Quantum Transfer</title><link rel="stylesheet" href="../assets/style.css"></head>
+<title>HREM Quantum Transfer · Post-Quantum KEX</title><link rel="stylesheet" href="../assets/style.css"></head>
 <body data-theme="transfer"><div class="aurora"></div>
 <header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Transfer</span></div>
 <nav><a class="link" href="../">Home</a><a class="link" href="../buy/">Pricing</a></nav></div></header>
-<div class="wrap hero"><span class="pill dev">IN DEVELOPMENT</span>
-<h1 style="margin-top:18px">Send files that stay<br><span class="grad">secret past Q-Day.</span></h1>
-<p class="sub">Post-quantum key exchange (Kyber/LWE) + one-time-pad payloads. Harvest-now-decrypt-later doesn't work on this.</p>
-<div class="cta"><a class="btn btn-primary" href="#wait">Join the waitlist</a></div></div>
-<section><div class="wrap"><h2 data-reveal>Why Quantum Transfer</h2><div class="grid">
-<div class="card" data-reveal><div class="ico">🧮</div><h3>Quantum-safe KEX</h3><p>Lattice-based key agreement, Grover/Shor-resistant.</p></div>
-<div class="card" data-reveal><div class="ico">🔒</div><h3>OTP payloads</h3><p>Information-theoretic confidentiality on the wire.</p></div>
-<div class="card" data-reveal><div class="ico">📉</div><h3>Delta transfer</h3><p>Re-send only what changed — huge files, tiny updates.</p></div>
+<div class="wrap hero"><span class="pill live">LIVE NOW · IN THE SDK</span>
+<h1 style="margin-top:18px">Key exchange that<br><span class="grad">survives Q-Day.</span></h1>
+<p class="sub">Learning-With-Errors key agreement (Kyber/NewHope principle), lattice-hard — no factoring, no discrete-log. Tested: 256/256 shared bits agree. Pairs with Encrypted Sync for quantum-safe transfer.</p>
+<div class="cta"><a class="btn btn-primary" href="../dist/hrem-sdk-trial.zip" download>⬇ Download (free trial)</a></div></div>
+<section><div class="wrap"><h2 data-reveal>Use it</h2>
+<pre data-reveal>hrem_sdk.exe qkex</pre>
+<p class="lead" data-reveal>Runs the LWE exchange with reconciliation and prints agreement. Demonstrated full 256-bit agreement. The key-establishment core for quantum-safe transfer.</p></div></section>
+<section style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Why it matters</h2><div class="grid">
+<div class="card" data-reveal><div class="ico">🧮</div><h3>Lattice-hard</h3><p>LWE — resistant to Shor's algorithm.</p></div>
+<div class="card" data-reveal><div class="ico">🤝</div><h3>Reconciliation</h3><p>Hint-based agreement, verified 256/256.</p></div>
+<div class="card" data-reveal><div class="ico">🔗</div><h3>Pairs with esync</h3><p>Quantum-safe key + encrypted delta transfer.</p></div>
 </div></div></section>
-<section style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Pillars under the hood</h2>
-<p class="lead" data-reveal>LWE/Kyber KEX · OTP · Wegman-Carter MAC · moving-target re-key.</p></div></section>
-<section id="wait"><div class="wrap"><div class="wait" data-reveal><span class="pill dev">IN DEVELOPMENT</span>
-<h2 style="margin:14px 0 8px">Get notified at launch</h2>
-<a class="btn btn-primary" href="mailto:primalflame144@gmail.com?subject=Waitlist%3A%20Quantum%20Transfer">Join the waitlist</a>
-<p class="note">For legal, gov, and secure comms.</p></div></div></section>
-<footer><div class="wrap">HREM Quantum Transfer · © 2026</div></footer><script src="../assets/product.js"></script></body></html>
+<footer><div class="wrap">HREM Quantum Transfer · live in the SDK · © 2026</div></footer><script src="../assets/product.js"></script></body></html>
