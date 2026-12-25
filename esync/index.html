@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HREM Encrypted Sync · rsync for ciphertext</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-theme="esync"><div class="aurora"></div>
+<header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Encrypted Sync</span></div>
+<nav><a class="link" href="../">Home</a><a class="link" href="../buy/">Pricing</a></nav></div></header>
+<div class="wrap hero"><span class="pill live">FLAGSHIP · LIVE NOW</span>
+<h1 style="margin-top:18px">rsync for <span class="grad">ciphertext.</span></h1>
+<p class="sub">rsync and CDN dedup fail on encrypted data — it looks random. HREM syncs it anyway. The server updates your encrypted files at ~100% reduction (in-regime) and never holds the key.</p>
+<div class="cta"><a class="btn btn-primary" href="../dist/hrem-sdk-trial.zip" download>⬇ Download (free trial)</a><a class="btn btn-ghost" href="#use">How it works</a></div></div>
+<section><div class="wrap"><h2 data-reveal>The moat, demonstrated</h2>
+<div class="stats">
+<div class="stat" data-reveal><div class="num">20 B</div><div class="lbl">to sync a 1 MB encrypted file</div></div>
+<div class="stat" data-reveal><div class="num">0</div><div class="lbl">times the server saw the key</div></div>
+<div class="stat" data-reveal><div class="num">exact</div><div class="lbl">rebuilt ciphertext decrypts correctly</div></div>
+</div>
+<p class="lead" data-reveal style="margin-top:26px">Delta and apply operate on ciphertext alone. A sync server can keep your encrypted data current while being unable to read it.</p></div></section>
+<section id="use" style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Use it</h2>
+<pre data-reveal>hrem_sdk.exe esync keygen "key" 1000000
+hrem_sdk.exe esync seal  "file" "key" "ct1"
+hrem_sdk.exe esync delta "ct1" "ct2" "patch"   (no key needed)
+hrem_sdk.exe esync apply "ct1" "patch" "ct2"   (no key needed)</pre>
+<p class="lead" data-reveal>In-regime: large files, small changes. The server can't read your content; like any delta sync, it sees which regions changed. For zero-metadata storage, use <a href="../vault/">Vault</a> (fresh key per file).</p></div></section>
+<section><div class="wrap"><h2 data-reveal>Who needs this</h2><div class="grid">
+<div class="card" data-reveal><div class="ico">☁️</div><h3>Encrypted cloud backup</h3><p>Sync ciphertext without re-uploading it whole.</p></div>
+<div class="card" data-reveal><div class="ico">🎮</div><h3>Game patches</h3><p>Ship encrypted updates as tiny deltas.</p></div>
+<div class="card" data-reveal><div class="ico">🚚</div><h3>Fleet / IoT</h3><p>Keep encrypted device state current on thin links.</p></div>
+</div></div></section>
+<footer><div class="wrap">HREM Encrypted Sync · flagship · © 2026</div></footer><script src="../assets/product.js"></script></body></html>
