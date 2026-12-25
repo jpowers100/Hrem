@@ -143,3 +143,6 @@ body[data-theme="relational"]{--accent:#fbbf24;--accent2:#f59e0b;--glow:rgba(251
 body[data-theme="intent_router"]{--accent:#34d399;--accent2:#10b981;--glow:rgba(52,211,153,.18)}
 body[data-theme="timelock"]{--accent:#94a3b8;--accent2:#64748b;--glow:rgba(148,163,184,.18)}
 body[data-theme="mux"]{--accent:#fb923c;--accent2:#f97316;--glow:rgba(251,146,60,.18)}
+body[data-theme="hmac_auth"]{--accent:#f472b6;--accent2:#ec4899;--glow:rgba(244,114,182,.18)}
+body[data-theme="fingerprint"]{--accent:#818cf8;--accent2:#6366f1;--glow:rgba(129,140,248,.18)}
+body[data-theme="keygen"]{--accent:#4ade80;--accent2:#22c55e;--glow:rgba(74,222,128,.18)}
