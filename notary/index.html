@@ -3,19 +3,18 @@
 <body data-theme="notary"><div class="aurora"></div>
 <header><div class="wrap nav"><div class="logo">H<span>REM</span> <span style="color:var(--muted);font-weight:500">/ Notary</span></div>
 <nav><a class="link" href="../">Home</a><a class="link" href="../buy/">Pricing</a></nav></div></header>
-<div class="wrap hero"><span class="pill dev">IN DEVELOPMENT</span>
+<div class="wrap hero"><span class="pill live">LIVE NOW · IN THE SDK</span>
 <h1 style="margin-top:18px">Prove it<br><span class="grad">wasn't altered.</span></h1>
-<p class="sub">Information-theoretic integrity + hash-based signatures. Tamper-evident logs, notarization, and audit trails that hold up even against quantum adversaries.</p>
-<div class="cta"><a class="btn btn-primary" href="#wait">Join the waitlist</a></div></div>
-<section><div class="wrap"><h2 data-reveal>Why Notary</h2><div class="grid">
-<div class="card" data-reveal><div class="ico">🧾</div><h3>Unforgeable integrity</h3><p>Wegman-Carter MAC — forgery probability ≤ 6.5e-18.</p></div>
-<div class="card" data-reveal><div class="ico">✍️</div><h3>Quantum-safe signatures</h3><p>Lamport hash-based signing, Grover-safe.</p></div>
-<div class="card" data-reveal><div class="ico">📜</div><h3>Audit trails</h3><p>Tamper-evident records for compliance &amp; legal.</p></div>
+<p class="sub">A quantum-safe integrity seal using the Wegman-Carter MAC (forgery probability ≤ 6.5e-18). Seal a file; any change — even one word — is detected.</p>
+<div class="cta"><a class="btn btn-primary" href="../dist/hrem-sdk-trial.zip" download>⬇ Download (free trial)</a><a class="btn btn-ghost" href="#use">How to use</a></div></div>
+<section id="use"><div class="wrap"><h2 data-reveal>Use it in 3 commands</h2>
+<pre data-reveal>hrem_sdk.exe notary keygen          (once — keep the key secret)
+hrem_sdk.exe notary sign   "contract.pdf"
+hrem_sdk.exe notary verify "contract.pdf"</pre>
+<p class="lead" data-reveal>Tested: sealed a file, verified VALID, edited one word → TAMPERED. Key-held verification (v1); public-key Lamport signing is on the roadmap.</p></div></section>
+<section style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Why Notary</h2><div class="grid">
+<div class="card" data-reveal><div class="ico">🧾</div><h3>Unforgeable integrity</h3><p>Wegman-Carter MAC — information-theoretic, quantum-safe.</p></div>
+<div class="card" data-reveal><div class="ico">🔍</div><h3>Tamper detection</h3><p>Any alteration breaks the seal. Verified in testing.</p></div>
+<div class="card" data-reveal><div class="ico">📜</div><h3>Sealed records</h3><p>Timestamped .notary record per file.</p></div>
 </div></div></section>
-<section style="background:var(--panel)"><div class="wrap"><h2 data-reveal>Pillars under the hood</h2>
-<p class="lead" data-reveal>Wegman-Carter MAC · Lamport signatures · keyed bytecode VM.</p></div></section>
-<section id="wait"><div class="wrap"><div class="wait" data-reveal><span class="pill dev">IN DEVELOPMENT</span>
-<h2 style="margin:14px 0 8px">Get notified at launch</h2>
-<a class="btn btn-primary" href="mailto:primalflame144@gmail.com?subject=Waitlist%3A%20Notary">Join the waitlist</a>
-<p class="note">For compliance, fintech, and legal.</p></div></div></section>
-<footer><div class="wrap">HREM Notary · © 2026</div></footer><script src="../assets/product.js"></script></body></html>
+<footer><div class="wrap">HREM Notary · live in the SDK · © 2026</div></footer><script src="../assets/product.js"></script></body></html>
