@@ -97,3 +97,6 @@ body[data-theme="shield"]{--accent:#f87171;--accent2:#fbbf24;--glow:rgba(248,113
 body[data-theme="transfer"]{--accent:#60a5fa;--accent2:#818cf8;--glow:rgba(96,165,250,.2)}
 body[data-theme="notary"]{--accent:#c084fc;--accent2:#fbbf24;--glow:rgba(192,132,252,.2)}
 body[data-theme="esync"]{--accent:#fbbf24;--accent2:#22d3ee;--glow:rgba(251,191,36,.2)}
+body[data-theme="patch"]{--accent:#a78bfa;--accent2:#e879f9;--glow:rgba(167,139,250,.2)}
+body[data-theme="sync"]{--accent:#38bdf8;--accent2:#22d3ee;--glow:rgba(56,189,248,.2)}
+body[data-theme="custody"]{--accent:#34d399;--accent2:#fbbf24;--glow:rgba(52,211,153,.2)}
