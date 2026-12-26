@@ -44,5 +44,35 @@
 </div></section>
 
 <footer><div class="wrap">HREM &middot; move less, save more &middot; &copy; 2026</div></footer>
+
+<!-- Email Capture Modal -->
+<div class="modal-overlay" id="trialModal">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeModal()">×</button>
+        <h3>🚀 Get Your 7-Day Unlimited Trial</h3>
+        <p>Enter your email to receive the download link, setup guide, and exclusive updates on new HREM tools.</p>
+        <form action="https://formsubmit.co/primalflame144@gmail.com" method="POST">
+            <!-- FormSubmit Config -->
+            <input type="hidden" name="_subject" value="New HREM 7-Day Trial Request">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://jpowers100.github.io/Hrem/dist/hrem-sdk-trial.zip">
+            
+            <input type="email" name="email" class="modal-input" placeholder="you@company.com" required>
+            <button type="submit" class="modal-btn">Send Me The Download Link ⬇</button>
+        </form>
+        <p style="font-size:0.8rem; margin-top:1rem; opacity:0.6;">No spam. Unsubscribe anytime. Your key stays offline.</p>
+    </div>
+</div>
+
+<script>
+function openModal() { document.getElementById('trialModal').classList.add('active'); }
+function closeModal() { document.getElementById('trialModal').classList.remove('active'); }
+// Close modal if clicking outside the box
+document.getElementById('trialModal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+});
+</script>
+
 </body>
 </html>
