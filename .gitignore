@@ -7,3 +7,8 @@
 !.gitignore
 !dist/
 !dist/hrem-sdk-trial.zip
+# public PWA assets (narrow exceptions — core .json still blocked)
+!static/manifest.json
+!static/icon.svg
+!static/icon-192.png
+!static/icon-512.png
