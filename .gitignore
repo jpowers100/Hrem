@@ -1,0 +1,9 @@
+# WHITELIST: only public site files are commit-able. ALL core engines/state ignored.
+*
+!*/
+!*.html
+!*.css
+!*.js
+!.gitignore
+!dist/
+!dist/hrem-sdk-trial.zip
